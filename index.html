@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PNG to PDF Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PNG to PDF Converter</h1>
+        <p>Select a PNG file, choose a quality level, and click "Convert to PDF" to download it as a PDF.</p>
+        <div class="options">
+            <input type="file" id="png-input" accept="image/png">
+            <select id="quality-select">
+                <option value="NONE">High Quality</option>
+                <option value="MEDIUM">Medium Quality (Smaller Size)</option>
+                <option value="FAST">Low Quality (Smallest Size)</option>
+            </select>
+        </div>
+        <button id="convert-btn">Convert to PDF</button>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
